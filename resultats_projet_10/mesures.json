@@ -1,0 +1,381 @@
+{
+  "projet": 10,
+  "graine": 2026,
+  "graines_finales": [
+    2026,
+    2027
+  ],
+  "parametres": {
+    "courbures": [
+      0.0,
+      0.4
+    ],
+    "mises_a_jour": 1500,
+    "taille_lot": 128,
+    "points_par_nuage": 256,
+    "reseau": "2 x 64 SiLU",
+    "lr": 0.001,
+    "tirages_evaluation": 1000,
+    "pas_euler": [
+      10,
+      40
+    ],
+    "reference": "RK4 200 pas",
+    "mmd": "500 points, noyau gaussien largeur 0.5",
+    "entrainements_utilises": 5
+  },
+  "versions": {
+    "python": "3.13.5",
+    "numpy": "2.5.3",
+    "torch": "2.12.1+cu130"
+  },
+  "evaluation": [
+    {
+      "c": 0.0,
+      "graine": 2026.0,
+      "pas": 10.0,
+      "mmd2": 0.0230725307406061,
+      "mmd2_std": 0.005381709755876564,
+      "occ_gauche": 0.47,
+      "err_solveur": 0.08855409175157547,
+      "ms": 1.0876765009015799
+    },
+    {
+      "c": 0.0,
+      "graine": 2026.0,
+      "pas": 40.0,
+      "mmd2": 0.015794355869783283,
+      "mmd2_std": 0.005576958725575047,
+      "occ_gauche": 0.472,
+      "err_solveur": 0.021470680832862854,
+      "ms": 4.271132202120498
+    },
+    {
+      "c": 0.0,
+      "graine": 2026.0,
+      "pas": "réf.",
+      "mmd2": 0.015106700168752808,
+      "mmd2_std": 0.005663871525325959,
+      "occ_gauche": 0.472,
+      "err_solveur": 0.0,
+      "ms": 85.95980620011687
+    },
+    {
+      "c": 0.4,
+      "graine": 2026.0,
+      "pas": 10.0,
+      "mmd2": 0.018810308359473737,
+      "mmd2_std": 0.004483486452501432,
+      "occ_gauche": 0.511,
+      "err_solveur": 0.08543659746646881,
+      "ms": 1.082935548038222
+    },
+    {
+      "c": 0.4,
+      "graine": 2026.0,
+      "pas": 40.0,
+      "mmd2": 0.016073709987386553,
+      "mmd2_std": 0.0040859410667689,
+      "occ_gauche": 0.522,
+      "err_solveur": 0.020915241912007332,
+      "ms": 4.225136750028469
+    },
+    {
+      "c": 0.4,
+      "graine": 2026.0,
+      "pas": "réf.",
+      "mmd2": 0.015352326436861508,
+      "mmd2_std": 0.003926652507434805,
+      "occ_gauche": 0.521,
+      "err_solveur": 0.0,
+      "ms": 84.56284219864756
+    },
+    {
+      "c": 0.0,
+      "graine": 2027.0,
+      "pas": 10.0,
+      "mmd2": 0.013808089248900313,
+      "mmd2_std": 0.0053636877679464935,
+      "occ_gauche": 0.464,
+      "err_solveur": 0.08587171882390976,
+      "ms": 1.069058250868693
+    },
+    {
+      "c": 0.0,
+      "graine": 2027.0,
+      "pas": 40.0,
+      "mmd2": 0.0091659679779583,
+      "mmd2_std": 0.00558507292850008,
+      "occ_gauche": 0.469,
+      "err_solveur": 0.020599015057086945,
+      "ms": 4.196888548904099
+    },
+    {
+      "c": 0.0,
+      "graine": 2027.0,
+      "pas": "réf.",
+      "mmd2": 0.009219209472237044,
+      "mmd2_std": 0.005671314159814625,
+      "occ_gauche": 0.469,
+      "err_solveur": 0.0,
+      "ms": 84.82145919697359
+    },
+    {
+      "c": 0.4,
+      "graine": 2027.0,
+      "pas": 10.0,
+      "mmd2": 0.028725445882280987,
+      "mmd2_std": 0.008390368812929799,
+      "occ_gauche": 0.463,
+      "err_solveur": 0.07691632956266403,
+      "ms": 1.1040071491152048
+    },
+    {
+      "c": 0.4,
+      "graine": 2027.0,
+      "pas": 40.0,
+      "mmd2": 0.025886885431853034,
+      "mmd2_std": 0.007660121235712996,
+      "occ_gauche": 0.466,
+      "err_solveur": 0.018793316558003426,
+      "ms": 4.264276000321843
+    },
+    {
+      "c": 0.4,
+      "graine": 2027.0,
+      "pas": "réf.",
+      "mmd2": 0.025114551112095707,
+      "mmd2_std": 0.007337896121361954,
+      "occ_gauche": 0.466,
+      "err_solveur": 0.0,
+      "ms": 84.37090500956401
+    }
+  ],
+  "mesures": [
+    {
+      "condition": "seuil de bruit MMD² (cible vs cible)",
+      "mmd2_moyenne": 0.0027067450481599864,
+      "mmd2_ecart_type": 0.0015650482313783792
+    },
+    {
+      "condition": "MMD² base vs cible (pire cas)",
+      "mmd2_moyenne": 0.18823019675762614,
+      "mmd2_ecart_type": 0.009069025604198226
+    },
+    {
+      "condition": "x_0,5 : c = 0 vs c = 0,4",
+      "mmd2": 0.02255868911743164
+    },
+    {
+      "condition": "x_0,5 : bruit (c = 0 vs c = 0)",
+      "mmd2_moyenne": 0.003207859396934509,
+      "mmd2_ecart_type": 0.0015545778531387737
+    },
+    {
+      "condition": "différences finies, pente log-log (c = 0,4)",
+      "pente": 1.9995058793476388
+    },
+    {
+      "condition": "chemins linéaires, démarrage",
+      "mmd2": 0.0864062074454735,
+      "mises_a_jour": 100.0,
+      "secondes": 0.07452853699214756
+    },
+    {
+      "condition": "entraînement c = 0.0, graine 2026",
+      "mises_a_jour": 1500.0,
+      "secondes": 0.7778582880273461,
+      "perte_train_fin": 0.9627099859714509,
+      "perte_test_init": 1.5472394227981567,
+      "perte_test_fin": 0.9698247909545898
+    },
+    {
+      "condition": "référence c = 0, graine 1, Euler 10 pas",
+      "mmd2": 0.022714506118397315,
+      "occupation_gauche": 0.47,
+      "occupation_droite": 0.53
+    },
+    {
+      "condition": "référence c = 0, graine 1, Euler 40 pas",
+      "mmd2": 0.015200570905132271,
+      "occupation_gauche": 0.472,
+      "occupation_droite": 0.528
+    },
+    {
+      "condition": "entraînement c = 0.4, graine 2026",
+      "mises_a_jour": 1500.0,
+      "secondes": 0.794726368971169,
+      "perte_train_fin": 1.54272118806839,
+      "perte_test_init": 2.8184916973114014,
+      "perte_test_fin": 1.4831616878509521
+    },
+    {
+      "condition": "entraînement c = 0.0, graine 2027",
+      "mises_a_jour": 1500.0,
+      "secondes": 0.7806990219978616,
+      "perte_train_fin": 0.9748558795452118,
+      "perte_test_init": 1.5237927436828613,
+      "perte_test_fin": 0.9455606937408447
+    },
+    {
+      "condition": "entraînement c = 0.4, graine 2027",
+      "mises_a_jour": 1500.0,
+      "secondes": 0.7797323639970273,
+      "perte_train_fin": 1.5792381167411804,
+      "perte_test_init": 2.8125381469726562,
+      "perte_test_fin": 1.4887785911560059
+    },
+    {
+      "condition": "rapport des seconds moments de u_t (c = 0,4 / c = 0)",
+      "rapport": 1.8204087599468246
+    },
+    {
+      "condition": "évaluation c = 0.0, graine 2026, 10 pas",
+      "mmd2": 0.0230725307406061,
+      "mmd2_std": 0.005381709755876564,
+      "occ_gauche": 0.47,
+      "err_solveur": 0.08855409175157547,
+      "ms": 1.0876765009015799
+    },
+    {
+      "condition": "évaluation c = 0.0, graine 2026, 40 pas",
+      "mmd2": 0.015794355869783283,
+      "mmd2_std": 0.005576958725575047,
+      "occ_gauche": 0.472,
+      "err_solveur": 0.021470680832862854,
+      "ms": 4.271132202120498
+    },
+    {
+      "condition": "évaluation c = 0.0, graine 2026, réf. pas",
+      "mmd2": 0.015106700168752808,
+      "mmd2_std": 0.005663871525325959,
+      "occ_gauche": 0.472,
+      "err_solveur": 0.0,
+      "ms": 85.95980620011687
+    },
+    {
+      "condition": "évaluation c = 0.4, graine 2026, 10 pas",
+      "mmd2": 0.018810308359473737,
+      "mmd2_std": 0.004483486452501432,
+      "occ_gauche": 0.511,
+      "err_solveur": 0.08543659746646881,
+      "ms": 1.082935548038222
+    },
+    {
+      "condition": "évaluation c = 0.4, graine 2026, 40 pas",
+      "mmd2": 0.016073709987386553,
+      "mmd2_std": 0.0040859410667689,
+      "occ_gauche": 0.522,
+      "err_solveur": 0.020915241912007332,
+      "ms": 4.225136750028469
+    },
+    {
+      "condition": "évaluation c = 0.4, graine 2026, réf. pas",
+      "mmd2": 0.015352326436861508,
+      "mmd2_std": 0.003926652507434805,
+      "occ_gauche": 0.521,
+      "err_solveur": 0.0,
+      "ms": 84.56284219864756
+    },
+    {
+      "condition": "évaluation c = 0.0, graine 2027, 10 pas",
+      "mmd2": 0.013808089248900313,
+      "mmd2_std": 0.0053636877679464935,
+      "occ_gauche": 0.464,
+      "err_solveur": 0.08587171882390976,
+      "ms": 1.069058250868693
+    },
+    {
+      "condition": "évaluation c = 0.0, graine 2027, 40 pas",
+      "mmd2": 0.0091659679779583,
+      "mmd2_std": 0.00558507292850008,
+      "occ_gauche": 0.469,
+      "err_solveur": 0.020599015057086945,
+      "ms": 4.196888548904099
+    },
+    {
+      "condition": "évaluation c = 0.0, graine 2027, réf. pas",
+      "mmd2": 0.009219209472237044,
+      "mmd2_std": 0.005671314159814625,
+      "occ_gauche": 0.469,
+      "err_solveur": 0.0,
+      "ms": 84.82145919697359
+    },
+    {
+      "condition": "évaluation c = 0.4, graine 2027, 10 pas",
+      "mmd2": 0.028725445882280987,
+      "mmd2_std": 0.008390368812929799,
+      "occ_gauche": 0.463,
+      "err_solveur": 0.07691632956266403,
+      "ms": 1.1040071491152048
+    },
+    {
+      "condition": "évaluation c = 0.4, graine 2027, 40 pas",
+      "mmd2": 0.025886885431853034,
+      "mmd2_std": 0.007660121235712996,
+      "occ_gauche": 0.466,
+      "err_solveur": 0.018793316558003426,
+      "ms": 4.264276000321843
+    },
+    {
+      "condition": "évaluation c = 0.4, graine 2027, réf. pas",
+      "mmd2": 0.025114551112095707,
+      "mmd2_std": 0.007337896121361954,
+      "occ_gauche": 0.466,
+      "err_solveur": 0.0,
+      "ms": 84.37090500956401
+    },
+    {
+      "condition": "rectitude c = 0.0, graine 2026",
+      "rectitude": 0.46221214532852173
+    },
+    {
+      "condition": "rectitude c = 0.4, graine 2026",
+      "rectitude": 0.44911909103393555
+    },
+    {
+      "condition": "rectitude c = 0.0, graine 2027",
+      "rectitude": 0.46983879804611206
+    },
+    {
+      "condition": "rectitude c = 0.4, graine 2027",
+      "rectitude": 0.3735191822052002
+    },
+    {
+      "condition": "angle net autour de l’origine c = 0.0, graine 2026",
+      "radians": 0.003654524916782975
+    },
+    {
+      "condition": "angle net autour de l’origine c = 0.4, graine 2026",
+      "radians": -1.1108508110046387
+    },
+    {
+      "condition": "angle net autour de l’origine c = 0.0, graine 2027",
+      "radians": -0.007806740235537291
+    },
+    {
+      "condition": "angle net autour de l’origine c = 0.4, graine 2027",
+      "radians": -1.1022014617919922
+    },
+    {
+      "condition": "frontière du couplage induit c = 0.0, graine 2026",
+      "angle_degres": 89.0,
+      "accord": 0.986
+    },
+    {
+      "condition": "frontière du couplage induit c = 0.4, graine 2026",
+      "angle_degres": 154.0,
+      "accord": 0.972
+    },
+    {
+      "condition": "frontière du couplage induit c = 0.0, graine 2027",
+      "angle_degres": 86.0,
+      "accord": 0.984
+    },
+    {
+      "condition": "frontière du couplage induit c = 0.4, graine 2027",
+      "angle_degres": 153.0,
+      "accord": 0.972
+    }
+  ]
+}
