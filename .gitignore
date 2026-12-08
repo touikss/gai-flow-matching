@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Supports de cours et articles (non redistribués)
+*.pdf
+
+# Hors projet : TP et notebooks de démarrage des autres sujets
+TP*_sujet.ipynb
+Projets — 15 notebooks de démarrage (CPU)-*/
+
+# Poids de réseaux
+*.pt
+
+# Notes locales
+CLAUDE.md
+plan.md
