@@ -271,6 +271,7 @@ Puis :
 - **Responsable / relecteur :**
 - **Ce qui a été fait :** en-tête du notebook (noms, instructions de lancement) ; synthèse (section 5) remplie : prédiction vs observation, formule, figures, conclusion, limites, reproductibilité (toutes les graines), code repris / ajouts / sources, mention de l'assistance IA ; export `mesures.json` activé (paramètres, versions, tableau d'évaluation, toutes les mesures) ; notebook exécuté par nbconvert avec sorties enregistrées, 0 erreur ; README mis à jour ; figures et `mesures.json` versionnés (poids `.pt` ignorés).
 - **Durée d'exécution complète du notebook :** 15,8 s (nbconvert, noyau neuf). Résultats identiques au chiffre près aux exécutions précédentes.
+- **Transparents :** `soutenance/soutenance_projet10.pptx`, 11 slides (Question 3, Méthode 1, Résultats 5, Conclusion 2), graphiques natifs PowerPoint construits à partir des mesures, notes d'orateur minutées (≈ 10 min au total). Tableau des rôles à compléter sur la slide 11.
 - **Durée de la répétition :**
 - **Retours de la répétition :**
 - **Observations :**

@@ -30,3 +30,4 @@ Puis « Restart & Run All » : environ 15 s sur CPU, données synthétiques gén
 - `Projet10_flow_matching_couplage_demarrage.ipynb` : notebook de l'étude, exécuté (les cellules « (groupe) » sont les ajouts du groupe)
 - `resultats_projet_10/mesures.json` : toutes les mesures, paramètres et versions
 - `resultats_projet_10/figures/` : figures A à D
+- `soutenance/soutenance_projet10.pptx` : transparents de la soutenance (11 slides, notes d’orateur minutées)
